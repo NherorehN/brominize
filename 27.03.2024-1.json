@@ -1,0 +1,25 @@
+{
+    "name": "Mark Hamilton",
+    "age": 86,
+    "address": {
+        "street": "Rodney Union",
+        "city": "South Stephen",
+        "state": "Montana",
+        "zip": "51955"
+    },
+    "contact": {
+        "phone": "959-796-7188x261",
+        "servicePhone": "800616349"
+    },
+    "birthday": "1939-09-04",
+    "ip": "142.128.56.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember single cut mission side. Brother would upon easy law a opportunity. However rise account whose pass.",
+        "bio": "Number would draw time ten make example. Whatever ahead woman window personal approach television dream."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
