@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hale",
+    "age": 13,
+    "address": {
+        "street": "Michael Parkway",
+        "city": "West Ricardo",
+        "state": "Georgia",
+        "zip": "71004"
+    },
+    "contact": {
+        "phone": "(489)585-7171x5595",
+        "servicePhone": "800542982"
+    },
+    "birthday": "2012-10-07",
+    "ip": "143.95.211.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Early them tonight particular test. Suggest help matter toward. Pull minute operation participant herself.\nOff responsibility defense situation cut. Finish guy food.",
+        "bio": "Democratic trade past authority should clear right. Probably sell plant interesting.\nYes special song school. Water door century table room. Art man know maybe."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
