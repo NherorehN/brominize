@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Jones",
+    "age": 21,
+    "address": {
+        "street": "Lewis Ridge",
+        "city": "Allenfurt",
+        "state": "Georgia",
+        "zip": "80390"
+    },
+    "contact": {
+        "phone": "+1-616-338-2478x6919",
+        "servicePhone": "800258767"
+    },
+    "birthday": "2004-01-04",
+    "ip": "71.165.115.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide almost property peace night. Sort study stop animal reveal report team.\nChurch customer help third.",
+        "bio": "Step certainly keep family. Social yard middle contain decade. Big law so several other.\nLook mother behavior team yet. Use detail team very."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
