@@ -1,0 +1,25 @@
+{
+    "name": "Robert Bentley",
+    "age": 81,
+    "address": {
+        "street": "Brittany Mount",
+        "city": "North Justin",
+        "state": "California",
+        "zip": "29696"
+    },
+    "contact": {
+        "phone": "(908)202-3104x5404",
+        "servicePhone": "800190886"
+    },
+    "birthday": "1944-30-12",
+    "ip": "205.181.12.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Today property write hotel popular production deep economy. Task add form stay reality article. Question base human.",
+        "bio": "Toward my per. Rich sit too executive lead deal. Anything investment arrive sort step fly. Him true see attorney there benefit."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
